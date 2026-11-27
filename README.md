@@ -89,6 +89,20 @@ az egyik időbeli korlát szükséges. A kliens `query` parancsa mindkét határ
 python -m pytest
 ```
 
+## Jenkins CI
+
+A projekt gyökerében található `Jenkinsfile` Jenkins Pipeline jobként futtatja a
+teszteket. A Jenkins agentnek Python 3.12+ verzióval és interneteléréssel kell
+rendelkeznie a függőségek telepítéséhez. Linux agenten `python3`, Windows
+agenteen a `py -3.13` parancsot használja.
+
+Jenkinsben hozz létre egy **Pipeline** jobot, válaszd a **Pipeline script from
+SCM** lehetőséget, add meg a Git repository URL-jét
+(`https://github.com/bencenemethdev/monitoring-client-server.git`), a `main`
+branch-et és a `Jenkinsfile` script path-ot. Ezután a **Build Now** elindítja a
+függőségek telepítését és a teszteket. A sikeres build eredményoldalán található
+URL a job/build ellenőrzésére használható.
+
 ## GitHub
 
 A `.gitignore` kizárja a virtuális környezetet, a helyi adatbázist, a gyorsítótárat
