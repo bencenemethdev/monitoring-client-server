@@ -8,7 +8,6 @@ adatbázisban tárolja és időintervallum szerint visszaadja azokat.
 
 - Python 3.12 vagy újabb
 - Windows, macOS vagy Linux
-- GitHubra feltöltéshez Git (a futtatáshoz nem szükséges)
 
 Külön MongoDB- vagy Docker-telepítés nem kell. A TinyDB a szerver mellett,
 `data/metrics.json` fájlban tárolja az adatokat.
